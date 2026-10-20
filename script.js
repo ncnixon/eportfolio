@@ -18,12 +18,16 @@ for (const ticket of tickets) {
       viewerLink.style.display = "none";
     }
     if (ticket.dataset.project === "yuma") {
-      viewerImage.src = "images/yuma.jpeg";
-      viewerImage.alt = "Downhill Yuma Gameplay";
-      viewerImage.hidden = false;
+        viewerImage.src = "images/yuma.jpeg";
+        viewerImage.alt = "Downhill Yuma Gameplay";
+        viewerImage.hidden = false;
+    } else if (ticket.dataset.project === "blog") {
+        viewerImage.src = "images/blog-home.png";
+        viewerImage.alt = "Django Blog Homepage - Logged Out";
+        viewerImage.hidden = false;
     } else {
-      viewerImage.hidden = true;
-      viewerImage.removeAttribute("src");
+        viewerImage.hidden = true;
+        viewerImage.removeAttribute("src");
     }
     viewer.showModal();
   });
